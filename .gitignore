@@ -1,0 +1,17 @@
+# Built packages (make them with build.ps1)
+dist/
+*.zip
+
+# Personal profile files and handover notes: never commit these
+*profile*.txt
+*Handover*
+*handover*
+
+# Local Claude settings kept outside git
+CLAUDE.local.md
+.claude/settings.local.json
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store

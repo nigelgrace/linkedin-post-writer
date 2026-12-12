@@ -1,0 +1,21 @@
+LinkedIn Post Writer: credits and third-party notices
+
+Copyright (c) 2026 Mark Gipson and Nige Grace. Released under the MIT licence
+(see LICENSE).
+
+skills/linkedin-post-writer/references/humanising-text.md
+  Writing patterns adapted from blader/humanizer and Mycelium AI's humanizer
+  (both released under the MIT licence), which draw on Wikipedia's
+  "Signs of AI writing" guide (WikiProject AI Cleanup). The patterns were
+  rewritten and adapted for LinkedIn posts in UK English.
+  - blader/humanizer: Copyright (c) 2025 Siqi Chen. Licence text in
+    third-party-licenses/blader-humanizer-MIT.txt.
+  - Mycelium AI's humanizer: the original repository and its copyright line
+    have not yet been located. Add its licence text to third-party-licenses/
+    once found.
+
+skills/linkedin-post-writer/references/graphics-design.md
+  Design principles adapted from Google Gemini's gemini-frontend-design skill
+  (released under the Apache License 2.0), rewritten for LinkedIn carousels and
+  short animations. The adapted principles were changed substantially from the
+  original. Licence text in third-party-licenses/Apache-2.0.txt.

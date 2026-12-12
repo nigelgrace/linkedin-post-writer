@@ -1,0 +1,12 @@
+{
+  "name": "linkedin-post-writer",
+  "version": "2.0.1",
+  "description": "Brainstorm, write and humanise LinkedIn posts in plain-text UK English, guided by the user's saved profile and goal, with posting advice, carousels, animations, an optional post log and periodic best-practice checks.",
+  "author": {
+    "name": "Mark Gipson and Nige Grace"
+  },
+  "homepage": "https://github.com/nigelgrace/linkedin-post-writer",
+  "repository": "https://github.com/nigelgrace/linkedin-post-writer",
+  "license": "MIT",
+  "keywords": ["linkedin", "writing", "social-media", "uk-english", "carousel", "humanise"]
+}

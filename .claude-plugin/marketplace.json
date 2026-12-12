@@ -1,0 +1,14 @@
+{
+  "name": "linkedin-post-writer",
+  "description": "LinkedIn Post Writer: a Claude plugin for writing LinkedIn posts in your own voice.",
+  "owner": {
+    "name": "Nige Grace"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-post-writer",
+      "source": "./",
+      "description": "Brainstorm, write and humanise LinkedIn posts in plain-text UK English, guided by the user's saved profile and goal."
+    }
+  ]
+}
