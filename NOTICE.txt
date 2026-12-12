@@ -10,9 +10,9 @@ skills/linkedin-post-writer/references/humanising-text.md
   rewritten and adapted for LinkedIn posts in UK English.
   - blader/humanizer: Copyright (c) 2025 Siqi Chen. Licence text in
     third-party-licenses/blader-humanizer-MIT.txt.
-  - Mycelium AI's humanizer: the original repository and its copyright line
-    have not yet been located. Add its licence text to third-party-licenses/
-    once found.
+  - Mycelium AI's humanizer: MIT licence, copyright Mycelium AI. Licence text
+    in third-party-licenses/mycelium-ai-humanizer-MIT.txt (exact copyright
+    line still to be checked against the original repository).
 
 skills/linkedin-post-writer/references/graphics-design.md
   Design principles adapted from Google Gemini's gemini-frontend-design skill
